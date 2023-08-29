@@ -5,3 +5,5 @@ JoaquinCamino12 - Camino Alonso Joaquin Nicolas - joaquincamino09@gmail.com
 Conichan - Figueroa Damián Nicolás - conichan139@gmail.com
 
 waltercamino - Camino Walter Daniel - waltercamino@hotmail.com
+
+CeCogot - Cecilia Edith Cogot - ceciliacogot@gmail.com
