@@ -11,3 +11,5 @@ CeCogot - Cecilia Edith Cogot - ceciliacogot@gmail.com
 IamPurpleBoy - Nicolás Emanuel Martin - nicolas.emanuel.martin@gmail.com
 
 Andres-r3 - Andres Della Porta - andresdellaporta@outlook.com
+
+xNachooox2442 - Gabriel Ignacio Bonzon - nachobonzon1@gmail.com
