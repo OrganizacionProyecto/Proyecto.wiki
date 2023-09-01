@@ -13,3 +13,6 @@ IamPurpleBoy - Nicolás Emanuel Martin - nicolas.emanuel.martin@gmail.com
 Andres-r3 - Andres Della Porta - andresdellaporta@outlook.com
 
 xNachooox2442 - Gabriel Ignacio Bonzon - nachobonzon1@gmail.com
+
+AntonellaAc - Antonella Acosta Gómez - 
+antonellacosta_93@hotmail.com
