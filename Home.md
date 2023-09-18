@@ -16,3 +16,5 @@ xNachooox2442 - Gabriel Ignacio Bonzon - nachobonzon1@gmail.com
 
 AntonellaAc - Antonella Acosta Gómez - 
 antonellacosta_93@hotmail.com
+
+sinistri - Sebastian Balestri - balestri@gmail.com
