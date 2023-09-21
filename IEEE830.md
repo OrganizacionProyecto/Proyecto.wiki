@@ -33,16 +33,16 @@ Fecha: 16/09/2023
    2.6 Requisitos Futuros
 
 3. **Requisitos Específicos**
-   3.1 Interfaces Externas
-   3.2 Funcionales
-      - 3.2.1 Registro de Usuarios
-      - 3.2.2 Búsqueda y Visualización de Productos
-      - 3.2.3 Agregar Productos al Carrito
-      - 3.2.4 Proceso de Compra
-   3.3 Requisitos de Rendimiento del Sitio
-   3.4 Restricciones de Diseño
-   3.5 Atributos del Sistema
-   3.6 Otros Requisitos
+    3.1 Interfaces Externas
+    3.2 Funcionales
+       3.2.1 Registro de Usuarios
+       3.2.2 Búsqueda y Visualización de Productos
+       3.2.3 Agregar Productos al Carrito
+       3.2.4 Proceso de Compra
+    3.3 Requisitos de Rendimiento del Sitio
+    3.4 Restricciones de Diseño
+    3.5 Atributos del Sistema
+    3.6 Otros Requisitos
     
 
 **1. Introducción**
