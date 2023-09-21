@@ -5,15 +5,16 @@
 Fecha: 16/09/2023
 
 ### Equipo de Desarrollo
-- Camino Alonso Joaquin Nicolas - [joaquincamino09@gmail.com]
-- Figueroa Damián Nicolás - [conichan139@gmail.com]
-- Camino Walter Daniel - [waltercamino@hotmail.com]
-- Cecilia Edith Cogot - [ceciliacogot@gmail.com]
-- Nicolás Emanuel Martin - [nicolas.emanuel.martin@gmail.com]
-- Andres Della Porta - [andresdellaporta@outlook.com]
-- Gabriel Ignacio Bonzon - [nachobonzon1@gmail.com]
-- Antonella Acosta Gómez - [antonellacosta_93@hotmail.com]
-- Sebastian Balestri - [balestri@gmail.com]
+- Joquin
+- Nacho
+- Nico
+- Sebastian
+- Omar
+- Anto
+- Walter
+- (falta un nombre)
+- Nico
+- Andres
 
 ### Tabla de Contenido
 1. **Introducción**
@@ -34,10 +35,10 @@ Fecha: 16/09/2023
 3. **Requisitos Específicos**
    3.1 Interfaces Externas
    3.2 Funcionales
-       - 3.2.1 Registro de Usuarios
-       - 3.2.2 Búsqueda y Visualización de Productos
-       - 3.2.3 Agregar Productos al Carrito
-       - 3.2.4 Proceso de Compra
+      - 3.2.1 Registro de Usuarios
+      - 3.2.2 Búsqueda y Visualización de Productos
+      - 3.2.3 Agregar Productos al Carrito
+      - 3.2.4 Proceso de Compra
    3.3 Requisitos de Rendimiento del Sitio
    3.4 Restricciones de Diseño
    3.5 Atributos del Sistema
