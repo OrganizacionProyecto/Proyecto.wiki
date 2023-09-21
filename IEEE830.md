@@ -34,7 +34,7 @@ Fecha: 16/09/2023
 3. **Requisitos Específicos**
    3.1 Interfaces Externas
    3.2 Funcionales
-       3.2.1 Registro de Usuarios
+        3.2.1 Registro de Usuarios
        3.2.2 Búsqueda y Visualización de Productos
        3.2.3 Agregar Productos al Carrito
        3.2.4 Proceso de Compra
