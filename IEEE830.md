@@ -5,16 +5,15 @@
 Fecha: 16/09/2023
 
 ### Equipo de Desarrollo
-- Joquin
-- Nacho
-- Nico
-- Sebastian
-- Omar
-- Anto
-- Walter
-- (falta un nombre)
-- Nico
-- Andres
+- Camino Alonso Joaquin Nicolas - [joaquincamino09@gmail.com]
+- Figueroa Damián Nicolás - [conichan139@gmail.com]
+- Camino Walter Daniel - [waltercamino@hotmail.com]
+- Cecilia Edith Cogot - [ceciliacogot@gmail.com]
+- Nicolás Emanuel Martin - [nicolas.emanuel.martin@gmail.com]
+- Andres Della Porta - [andresdellaporta@outlook.com]
+- Gabriel Ignacio Bonzon - [nachobonzon1@gmail.com]
+- Antonella Acosta Gómez - [antonellacosta_93@hotmail.com]
+- Sebastian Balestri - [balestri@gmail.com]
 
 ### Tabla de Contenido
 1. **Introducción**
