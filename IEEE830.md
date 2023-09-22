@@ -12,7 +12,7 @@ Fecha: 16/09/2023
 - Omar
 - Anto
 - Walter
-- (falta un nombre)
+- Ceci
 - Nico
 - Andres
 
