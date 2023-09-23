@@ -67,7 +67,6 @@ El nombre del proyecto es "Aymara" y abarca todo el desarrollo de la página web
 ### 2.1 Perspectiva del Producto
 La página web "Aymara" será un sitio de comercio electrónico independiente que permitirá a los usuarios explorar y comprar una variedad de productos naturales, como alimentos orgánicos, suplementos dietéticos y productos de cuidado personal. El sistema está compuesto por varias clases que interactúan para ofrecer esta funcionalidad y, luego de la unión del barckend con el frontend, será independiente de cualquier otro proyecto.
 
-<a/> #insertar diagrama de bloques
 
 
 ### 2.2 Funciones del Producto
@@ -85,7 +84,6 @@ Las funciones clave del producto para este primer sprint incluirán un bosquejo 
 
 Estas clases forman parte de la estructura central del sistema y son esenciales para el funcionamiento de la página web "Aymara".
 
-<a/ > Insertar relaciones entre funciones
 
 
 ## 2.3 Características de los Usuarios
