@@ -82,7 +82,7 @@ Las funciones clave del producto para este primer sprint incluirán un bosquejo 
 **Clases del Sistema**
 - *Clase Main:* Esta clase sirve como punto de entrada del programa y controla el flujo principal de la aplicación. Permite el ingreso con usuario y contraseña.
 - *Clase Producto:* Representa los productos que se venden en la tienda, con atributos como nombre, descripción, precio, imagenes, stock y categoría.
-- *Clase Categoría de Producto:* Define las categorías a las que pertenecen los productos, lo que ayuda en la organización y búsqueda de productos. Contiene atributos como id y nombre.
+- *Clase Categoría:* Define las categorías a las que pertenecen los productos, lo que ayuda en la organización y búsqueda de productos. Contiene atributos como id y nombre.
 - *Clase Usuario:* ()
 - *Clase Administrador:* ()
 - *Clase Cliente:* Gestiona la información de los clientes registrados en el sitio, incluyendo datos como nombre, apellido, dirección de correo electrónico, dni, domicilio y contraseña.
