@@ -65,6 +65,18 @@ Participantes: Equipo de Desarrollo (Frontend y Backend) y Scrum Master.
 *Establecimiento del plazo de entrega para el Sprint 2 (semana del 16/10).
 *Discusión de los objetivos y expectativas para el Sprint 2.
 
+# Sprint 2 Daily Meeting
+Objetivo: Realizar una revisión diaria del progreso del Sprint 2.
+
+Frecuencia: Se lleva a cabo una vez por día (O cada algunos días) durante todo el Sprint 2.
+
+Participantes: Equipo de Desarrollo (Frontend y Backend) y Scrum Master.
+
+## Agenda:
+* Revisión de modificaciones en el progreso del sprint.
+* Identificación de cualquier impedimento o desafío que haya surgido y búsqueda de soluciones.
+* Discusión sobre cómo se está avanzando en relación con el plan original del Sprint.
+
 # Sprint 2 Weekly Meeting
 Objetivo: Realizar una revisión semanal del progreso del Sprint 2.
 
